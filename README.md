@@ -1,102 +1,75 @@
-<!--
-  README for RaghuRamani — futuristic, technical, and product-forward.
-  Drop this into your GitHub profile README.md (replace placeholders if needed).
--->
-
 <!-- =========================
-     Header — 2-line hero
+     Profile README — Raghu Ramani
+     Clean • Product-engineering • Designer-forward
    ========================= -->
+
 <h1 align="center">Raghu Ramani 👋</h1>
 <p align="center">
-  <strong>Product-focused Software Engineer • B2B Compliance & Supply-chain • AI • Data & Microservices</strong><br/>
-  Building compliance-grade systems, analytics-driven products and production microservices that scale.
+  <strong>Product Engineer — Compliance systems · Microservices · Observability</strong><br/>
+  Building production microservices, analytics-led products and resilient integrations for B2B compliance.
 </p>
 
-<!-- =========================
-     Badges / Snapshot
-   ========================= -->
 <p align="center">
-  <img alt="GitHub repo size" src="https://img.shields.io/badge/Top%20Skills-Python%20%7C%20Java%20%7C%20SQL%20%7C%20Spring%20Boot-blue?logo=python"/>
-  <img alt="Power BI" src="https://img.shields.io/badge/BI-Power%20BI-orange?logo=power-bi"/>
-  <img alt="Cloud" src="https://img.shields.io/badge/Infra-AWS%20%7C%20Docker-lightgrey?logo=amazon-aws"/>
-  <img alt="Role" src="https://img.shields.io/badge/Role-Product%20Engineer%20%7C%20PM%20%7C%20Data%20Eng-green"/>
+  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-lightgrey" alt="location" />
+  <img src="https://img.shields.io/badge/Role-Product%20Engineer-blue" alt="role" />
+  <img src="https://img.shields.io/badge/Available-for-Opportunities-green" alt="available" />
 </p>
 
-<!-- =========================
-     GitHub Stats (dynamic cards)
-   ========================= -->
+---
+
+## 🔎 Quick links
+- **GitHub:** https://github.com/RaghuRamani  
+- **LeetCode:** https://leetcode.com/u/RaghuRamani/  
+- **Prototype (live):** Supply Guard Dashboard — https://preview--supply-guard-dash.lovable.app/dashboard  
+- **Prototype (live):** Hisaab — https://hisaab-safe-to-spend.lovable.app/
+
+---
+
+## 📊 GitHub snapshot
 <p align="center">
-  <!-- GitHub Stats -->
-  <img alt="Raghu's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=RaghuRamani&show_icons=true&theme=dark&hide_border=true"/>
-  <!-- Top languages -->
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaghuRamani&layout=compact&theme=dark&hide_border=true"/>
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=RaghuRamani&show_icons=true&theme=dark&hide_border=true" />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaghuRamani&layout=compact&theme=dark&hide_border=true" />
 </p>
 
 ---
 
-## ⚡ Quick Snapshot
-- 🔬 Domain: B2B SaaS for pharmaceutical supply-chain compliance and logistics  
-- 🧭 Product focus: compliance modules, government reporting, warehouse UX & analytics  
-- 📊 Data & Analytics: Power BI, OpenSearch dashboards, automated regression & RCA tooling  
-- 🧩 Engineering: Spring Boot microservices, REST APIs, CI/CD pipelines, feature toggles
+## ⚙️ Tech stack
+**Languages:** Python · Java · SQL · JavaScript (Node)  
+**Frameworks / Infra:** Spring Boot · REST APIs · Docker · GitHub Actions · AWS (basic)  
+**Data & Analytics:** Power BI · OpenSearch · Pandas · SQL  
+**Tools:** Figma · Postman · Jira · Confluence · Agile (Scrum)
 
 ---
 
-## 🔭 Selected Projects (live & repos)
-> Click to view — short descriptions follow.
-
-- **Prototype:** [Supply Guard Dashboard](https://preview--supply-guard-dash.lovable.app/dashboard) — live analytics interface for shipment visibility & compliance metrics  
-- **Prototype:** [Hisaab — Safe to Spend](https://hisaab-safe-to-spend.lovable.app/) — personal finance & budgeting app for irregular-income users  
-- **GitHub:** [Banking Microservices Platform](https://github.com/RaghuRamani/microservices-project) — fintech microservices architecture  
-- **GitHub:** [Excel Automation Utility](https://github.com/RaghuRamani/ExcelReadandWrite) — data I/O automation for spreadsheets  
-- **GitHub:** [YouTube Clone (forkable)](https://github.com/RaghuRamani/youtube-clone) — frontend/backend demo (fork of upstream)  
-
----
-
-## 📈 What I build (high-level)
-- **Compliance microservices** that automate government reporting and reduce manual reporting load (API-driven, resilient connectors).  
-- **Operational analytics** (Power BI + OpenSearch) that surface failed reports, regressions and RCA trends — accelerate MTTR and reduce recurrence.  
-- **Data tooling & automation** to save operator FTE hours and cut exception rates via server-side validation and idempotent handlers.  
-- **Rapid MVP pipelines**: story-splitting, CI/CD automation and feature flags to compress release cycles and validate revenue-driving features quickly.
+## 🚀 Selected projects (click to open)
+| Project | Type | Short |
+|---|---:|---|
+| **Supply Guard Dashboard** | Live prototype | Shipment visibility & compliance analytics — https://preview--supply-guard-dash.lovable.app/dashboard |
+| **Hisaab** | Live prototype | Safe-to-spend & expense tracking for irregular-income users — https://hisaab-safe-to-spend.lovable.app/ |
+| **Banking Microservices Platform** | GitHub | Domain-specific microservices & integration patterns — https://github.com/RaghuRamani/microservices-project |
+| **Excel Automation Utility** | GitHub | Read/write automation for Excel-based workflows — https://github.com/RaghuRamani/ExcelReadandWrite |
+| **YouTube Clone (fork)** | GitHub | Frontend/backend demo for learning / prototype use — repo on profile |
 
 ---
 
-## 🔧 Technical Skills
-**Languages & Frameworks:** Python · Java · Spring Boot · SQL · JavaScript (Node)  
-**Data & Analytics:** Power BI · OpenSearch · Pandas · Matplotlib · SQL  
-**DevOps & Infra:** Docker · GitHub Actions · CI/CD · REST APIs · Feature toggles · AWS basics  
-**Tools & UX:** Figma · Postman · Jira · Confluence · Agile (Scrum)
+## 📈 Data & observability highlights
+- Real-time Power BI dashboards for failed-report visibility and regression test flags used by leadership.  
+- Incident heatmaps + RCA dashboards that turned recurring failures into prioritized backlog epics.  
+- Automated validation and idempotent handlers that removed manual reconciliation steps for compliance reporting.
 
 ---
 
-## 🧪 Data & Observability (examples)
-- Automated dashboards for regression test failures → flags failing test cases for leadership review  
-- Power BI incident dashboards that surfaced recurring defects for preventive fixes and reduced MTTR ~35% (project example)  
-- RCA heatmaps that converted failure clusters into backlog epics and cut recurrence by ~80% in targeted flows
+## 🧩 Impact snapshots (resume highlights)
+- Automated 95% of manual compliance reporting via a Spring Boot microservice + API connectors.  
+- Mitigated CAPA recurrence by 35% through structured RCA and targeted design fixes.  
+- Orchestrated war-room RCA to restore critical reporting flows for a major pharma client.
 
 ---
 
-## 🧠 Highlights & Impact
-- Designed compliance microservices that automated 95% of manual reporting and improved regulatory success rates.  
-- Led war-room RCA to safeguard drug supply reporting for a high-profile pharma client, restoring critical flows under SLA.  
-- Drove feature revenue contribution by accelerating MVP delivery through story readiness, CI/CD, and feature toggles.
-
----
-
-## 📫 Connect & More
-- GitHub: https://github.com/RaghuRamani  
-- LeetCode: https://leetcode.com/u/RaghuRamani/  
-- Portfolio / Prototypes: https://preview--supply-guard-dash.lovable.app/dashboard · https://hisaab-safe-to-spend.lovable.app/  
-
----
-
-## 🧩 How to run my prototypes (quick)
+## 🛠 How to run (examples)
 ```bash
-# clone the repo (example)
+# clone a backend microservices project (example)
 git clone https://github.com/RaghuRamani/microservices-project.git
 cd microservices-project
-
-# run backend (example)
 ./mvnw spring-boot:run
-
-# open dashboard: http://localhost:3000 or visit live preview links above
+# or follow project README for frontend/dashboard steps
