@@ -2,7 +2,7 @@
 
 <h1 align="center">Raghu Ramani 👋</h1>
 <p align="center">
-  <strong>ISB PGP (2025–26) • Mumbai</strong> · Product Engineer → Aspiring PM (AI-enabled B2B / regulated domains)
+  <strong>ISB PGP (2025–26) • Mumbai</strong> · Product Engineer →  PM @ OLX & CarWale (AI-enabled B2B / regulated domains)
 </p>
 
 <p align="center">
