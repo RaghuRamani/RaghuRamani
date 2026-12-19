@@ -48,9 +48,8 @@
 ## 📫 Links
 - GitHub: https://github.com/RaghuRamani  
 - LeetCode: https://leetcode.com/u/RaghuRamani/  
-- LinkedIn: (add your LinkedIn URL)  
-- Email: (add your email)
-
+- LinkedIn: (https://www.linkedin.com/in/raghuramani/)
+- Email: raghu18767@gmail.com
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RaghuRamani&show_icons=true&theme=dark&hide_border=true" alt="github-stats" />
 </p>
